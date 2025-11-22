@@ -1,0 +1,57 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# MacOS
+.DS_Store
+
+# VSCode settings
+.vscode/
+
+# Logs
+*.log
+
+# Chrome driver binaries downloaded by webdriver_manager
+*.exe
+chromedriver
+chromedriver.exe
+geckodriver
+msedgedriver
+driver/
+
+# Selenium profile data (로그인 세션/쿠키 포함 → 절대 유출 X)
+selenium_profile/
+selenium_profile_default/
+
+# Local auth or sensitive configs
+*.env
+credentials.json
+auth.json
+
+# Cache files
+.cache/
+tmp/
+temp/
+
+# pyproject build files
+*.egg
+*.manifest
+
+# JetBrains IDEs
+.idea/
+
+
+# Else Files
+autolec-test.py
+export
